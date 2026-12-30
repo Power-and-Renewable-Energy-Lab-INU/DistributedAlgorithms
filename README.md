@@ -23,8 +23,7 @@ This repository contains the resources associated with our research on distribut
 #### Demonstration Video
 
 - Hardware Setup : https://youtube.com/shorts/BvvQ4u8MznI?feature=share
-- Real-Time Simulation Demonstration : https://youtu.be/GLXogoCrMKQ 
-- Hardware Test Demonstration of the Current Study : https://youtu.be/-BY2F_JfEwY
+- Hardware Test Demonstration : https://youtu.be/-BY2F_JfEwY
 
 ## Hardware In Loop System Test Environment
 
