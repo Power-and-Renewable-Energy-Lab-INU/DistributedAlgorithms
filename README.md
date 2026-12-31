@@ -25,6 +25,8 @@ This repository contains the resources associated with our research on distribut
 - Hardware Setup : https://youtube.com/shorts/BvvQ4u8MznI?feature=share
 - Hardware Test Demonstration : https://youtu.be/-BY2F_JfEwY
 
+[![Hardware Test Demonstration](assets/v2/HardwareTestDemonstration.png)](https://youtu.be/-BY2F_JfEwY)
+
 ## Hardware In Loop System Test Environment
 
 ![Hardware Setup](assets/v2/HardwareSetup.png)
